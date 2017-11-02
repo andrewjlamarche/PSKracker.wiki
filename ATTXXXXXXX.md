@@ -1,2 +1,0 @@
-# ATTXXXXXXX WPA Algorithm
-
