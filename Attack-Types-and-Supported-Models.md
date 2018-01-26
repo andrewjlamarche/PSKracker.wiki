@@ -5,6 +5,7 @@
 * ![wps](https://img.shields.io/badge/wps-√-brightgreen.svg) means you will be given one (or a handful) of possible WPS PINs.
 * ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg) means there are one or more dictionaries included in the 'dicts' folder.
 * ![bssid](https://img.shields.io/badge/bssid-!-yellow.svg) means the bssid of the network is required.
+* If there is a model in `code tags` listed, that is the option to use with the `-t` argument in pskracker.
 
 # Supported Models
 
