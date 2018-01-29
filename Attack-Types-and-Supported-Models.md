@@ -1,6 +1,6 @@
 # Attack Types
 
-* ![bruteforce](https://img.shields.io/badge/bruteforce-√-brightgreen.svg) means the output of PSKracker should be piped into a password recovery tool, such as Hashcat.
+* ![bruteforce](https://img.shields.io/badge/bruteforce-√-brightgreen.svg) means PSKracker will output a large amount of possible keys and should be piped into a password recovery tool, such as Hashcat.
 * ![psk](https://img.shields.io/badge/psk-√-brightgreen.svg) means you will be given one (or a handful) of possible keys.
 * ![wps](https://img.shields.io/badge/wps-√-brightgreen.svg) means you will be given one (or a handful) of possible WPS PINs.
 * ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg) means there are one or more dictionaries included in the 'dicts' folder.
