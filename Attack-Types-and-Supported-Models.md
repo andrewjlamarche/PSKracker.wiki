@@ -9,14 +9,13 @@
 
 # Supported Models
 
-
 ## ATT
 * ATT Arris NVG589 `nvg589` ![bruteforce](https://img.shields.io/badge/bruteforce-√-brightgreen.svg)
 * ATT Arris NVG599 `nvg599` ![bruteforce](https://img.shields.io/badge/bruteforce-√-brightgreen.svg)
 
 #### Usage
 `pskracker -t nvg589 | hashcat -m 2500 ATTXXXXXXX.hccapx`
-
+`pskracker -t att -f`
 
 ## Comcast/Xfinity
 * Comcast/Xfinity Cisco DPC3939 `dpc3939` ![psk](https://img.shields.io/badge/psk-√-brightgreen.svg) ![bssid](https://img.shields.io/badge/bssid-!-yellow.svg)
@@ -31,7 +30,6 @@
 
 #### Notes
 * `5num.txt 6.txt` and `6num.txt 5.txt` are dictionary order options for combinator attack
-
 
 ## EE
 * Models following **EE-Brightbox-XXXXXX** and **EE-XXXXXX** SSID pattern ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg)
