@@ -34,8 +34,16 @@
 
 
 ## EE
-* Models following EE-Brightbox-XXXXXX SSID pattern ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg)
+* Models following EE-Brightbox-XXXXXX and EE-XXXXXX SSID pattern ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg)
 
+#### Usage
+'hashcat -m 2500 EE-XXXXXX.hccapx -j '$-' -a 1 3-4_4-3.txt 5-norm.txt'
+
+#### Notes
+Possible key formats:
+* 3-4_4-3.txt 5-norm.txt
+* 3-5_5-3.txt 4-norm.txt
+* 4-5_5-4.txt 3-norm.txt
 
 ## NETGEAR
 * Models following NETGEARXX SSID pattern ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg)
