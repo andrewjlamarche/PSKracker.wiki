@@ -37,7 +37,7 @@
 * Models following EE-Brightbox-XXXXXX and EE-XXXXXX SSID pattern ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg)
 
 #### Usage
-'hashcat -m 2500 EE-XXXXXX.hccapx -j '$-' -a 1 3-4_4-3.txt 5-norm.txt'
+`hashcat -m 2500 EE-XXXXXX.hccapx -j '$-' -a 1 3-4_4-3.txt 5-norm.txt`
 
 #### Notes
 Possible key formats:
