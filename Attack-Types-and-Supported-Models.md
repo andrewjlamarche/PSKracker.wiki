@@ -18,6 +18,12 @@
 
 `pskracker -t att -f`
 
+## Belkin
+* Some models following **Belkin.xxxx**, **belkin.xxxx** and **belkin.xxx** SSID pattern ![psk](https://img.shields.io/badge/psk-√-brightgreen.svg) ![bssid](https://img.shields.io/badge/bssid-!-yellow.svg)
+
+#### Usage
+`pskracker -t belkin -f -b 00:11:22:33:44:55 | hashcat -m 2500 belkin.hccapx`
+
 ## Comcast/Xfinity
 * Comcast/Xfinity Cisco DPC3939 `dpc3939` ![psk](https://img.shields.io/badge/psk-√-brightgreen.svg) ![bssid](https://img.shields.io/badge/bssid-!-yellow.svg)
 * Comcast/Xfinity Cisco DPC3941 `dpc3941` ![psk](https://img.shields.io/badge/psk-√-brightgreen.svg) ![dictionary](https://img.shields.io/badge/dictionary-√-brightgreen.svg) ![bssid](https://img.shields.io/badge/bssid-!-yellow.svg)
